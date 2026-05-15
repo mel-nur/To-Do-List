@@ -16,7 +16,7 @@ Bu proje, modern web teknolojileri kullanılarak geliştirilmiş, kullanıcı do
 Uygulamanın nasıl çalıştığını aşağıdaki videodan izleyebilirsiniz:
 
 
-[https://github.com/kullaniciadi/projeadi/assets/video-linki.mp4]
+[[https://github.com/kullaniciadi/projeadi/assets/video-linki.mp4]](https://github.com/mel-nur/To-Do-List/issues/2#issue-4452633095)
 
 ## 🛠️ Kullanılan Teknolojiler
 
