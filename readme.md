@@ -15,9 +15,8 @@ Bu proje, modern web teknolojileri kullanılarak geliştirilmiş, kullanıcı do
 
 Uygulamanın nasıl çalıştığını aşağıdaki videodan izleyebilirsiniz:
 
-<!-- Video dosyanızın yolunu buraya ekleyin (Örn: assets/demo.mp4) -->
 
-[https://github.com/kullaniciadi/projeadi/assets/video-linki.mp4]([https://github.com/kullaniciadi/projeadi/assets/video-linki.mp4](https://github.com/user-attachments/assets/109efedf-9333-49d3-98e5-ae978751ae24))
+[https://github.com/kullaniciadi/projeadi/assets/video-linki.mp4]
 
 ## 🛠️ Kullanılan Teknolojiler
 
