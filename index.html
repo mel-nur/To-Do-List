@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="container">
+        <h2>TO-DO LİST</h2>
+        <p id="info"></p>
+    
+        <div class="input-group">
+            <input id="task" placeholder="Task Giriniz">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <div id="modal" class="modal-overlay">
+            <div class="modal-box">
+                <button id="closeBtn" onclick="closeModal()">X</button>
+                <h3 id="modalTitle">Onay Gerekli</h3>
+                <p id="modalMessage">Bu işlemi yapmak istediğinize emin misiniz?</p>
+
+                <input id="modalInput" type="text" placeholder="Yeni bir task giriniz...">
+                <div class="modal-actions">
+                    <button id="confirmBtn">Evet</button>
+                    <button class="cancelBtn" onclick="closeModal()">Vazgeç</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="filters">
+            <button onclick="displayTasks('all')">Tümü</button>
+            <button onclick="displayTasks('active')">Aktif</button>
+            <button onclick="displayTasks('completed')">Tamamlananlar</button>
+            <button onclick="sortTasks()" style="background: #d764a7">A-Z Sırala</button>
+        </div>
+        
+        <ul id="list"></ul>
+        <button onclick="clearAll()">Clear All</button>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
